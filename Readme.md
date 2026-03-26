@@ -1,0 +1,2 @@
+# MarkDown
+O Markdown é uma linguagem de marcação leve e simples, criada para facilitar a escrita e a leitura de textos na internet. A ideia principal é que você possa formatar um documento usando apenas caracteres comuns do teclado, sem precisar de menus complexos ou códigos pesados como o HTML.
